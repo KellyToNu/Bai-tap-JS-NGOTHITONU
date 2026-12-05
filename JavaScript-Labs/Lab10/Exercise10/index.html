@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Lab 10</title>
+    <link rel="stylesheet" href="../../css/exercise-nav.css">
+    <link rel="stylesheet" href="../css/consume.css">
+
+    <script src="../../js/console-mirror.js"></script>
+    <!-- Exercise 10.1: tải jQuery từ CDN -->
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+    <!-- dự phòng: nếu CDN lỗi thì tải bản jQuery lưu trong repository -->
+    <script type="text/javascript">
+    window.jQuery ||
+       document.write('<script src="../js/jquery-3.1.1.min.js"><\/script>');
+    </script>
+    <script type="text/javascript" language="javascript" src="js/lab10-walkthrough10.js"></script>
+
+</head>
+<body >
+<nav class="ex-topbar"><a href="../index.html">&larr; Lab 10</a><strong>Exercise 10.10 – jqXHR Handling</strong><a class="ex-home" href="../../index.html">Trang chủ JavaScript-Labs</a></nav>
+
+<button id="consume">Consume</button>
+<a href="#" id="consumeBad">Thử với URL lỗi (kiểm tra .fail)</a>
+<div id="results">
+    <ul></ul>
+</div>
+<div class="animLoading"><img src="../images/ajax-loader.gif" /></div>
+
+<div class="ex-note">
+  Dịch vụ gốc trong tài liệu (<code>http://www.randyconnolly.com/funwebdev/services/travel/cities.php</code>) dùng giao thức
+  <b>http</b>, nên khi chạy trên GitHub Pages (<b>https</b>) trình duyệt sẽ chặn do <i>mixed content</i>. Vì vậy bài làm gọi
+  file <code>../data/cities.json</code> có cùng cấu trúc JSON (mảng đối tượng có thuộc tính <code>name</code>) được lưu ngay trong repository.
+  Muốn thử dịch vụ gốc khi chạy trên máy (http), chỉ cần đổi biến <code>url</code> trong file JS.
+</div>
+</body>
+</html>

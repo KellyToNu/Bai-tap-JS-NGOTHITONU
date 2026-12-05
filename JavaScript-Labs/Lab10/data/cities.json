@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Calgary"
+  },
+  {
+    "id": 2,
+    "name": "Banff"
+  },
+  {
+    "id": 3,
+    "name": "Lunenburg"
+  },
+  {
+    "id": 4,
+    "name": "Halifax"
+  },
+  {
+    "id": 5,
+    "name": "Toronto"
+  },
+  {
+    "id": 6,
+    "name": "Vancouver"
+  },
+  {
+    "id": 7,
+    "name": "Florence"
+  },
+  {
+    "id": 8,
+    "name": "Rome"
+  },
+  {
+    "id": 9,
+    "name": "Venice"
+  },
+  {
+    "id": 10,
+    "name": "Athens"
+  },
+  {
+    "id": 11,
+    "name": "Budapest"
+  },
+  {
+    "id": 12,
+    "name": "Battle"
+  },
+  {
+    "id": 13,
+    "name": "London"
+  },
+  {
+    "id": 14,
+    "name": "Paris"
+  },
+  {
+    "id": 15,
+    "name": "Barcelona"
+  },
+  {
+    "id": 16,
+    "name": "Berlin"
+  },
+  {
+    "id": 17,
+    "name": "Nassau"
+  },
+  {
+    "id": 18,
+    "name": "Accra"
+  },
+  {
+    "id": 19,
+    "name": "New York"
+  },
+  {
+    "id": 20,
+    "name": "Ho Chi Minh City"
+  }
+]
