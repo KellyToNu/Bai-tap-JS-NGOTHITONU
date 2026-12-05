@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Lab 9</title>
+   <link rel="stylesheet" href="../../css/exercise-nav.css">
+   <link rel="stylesheet" type="text/css" href="../css/lab09.css" />
+   <script src="../../js/console-mirror.js"></script>
+   <script type="text/javascript" language="javascript" src="js/lab09-walkthrough06.js"></script>
+</head>
+<body>
+<nav class="ex-topbar"><a href="../index.html">&larr; Lab 09</a><strong>Exercise 9.6 – Debugging Events</strong><a class="ex-home" href="../../index.html">Trang chủ JavaScript-Labs</a></nav>
+<header>
+  <h1>DOM Timing</h1>
+</header>
+
+<script>
+   // add function calls here
+   for (count=1; count<6; count++) {
+      document.write(outputBox(count));
+   }
+</script>
+<div class="ex-note">Rê chuột qua từng hộp để thấy alert <code>triggered by divN</code>. Gỡ lỗi: F12 &rarr; tab <b>Sources</b> &rarr; mở <code>js/lab09-walkthrough06.js</code> &rarr; click số dòng chứa <code>alert()</code> để đặt breakpoint, rê chuột lại vào hộp rồi xem biến <code>e</code> và <code>e.target</code> trong mục <b>Scope</b> / <b>Watch</b>; dùng các nút Resume (F8) và Step over (F10) để chạy tiếp.</div>
+<footer>
+  <p><em>Copyright &copy; 2015</em></p>
+</footer>
+</body>
+</html>

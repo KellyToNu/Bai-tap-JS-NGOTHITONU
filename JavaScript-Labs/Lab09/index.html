@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Danh sách exercise Lab 09">
+  <meta name="author" content="Ngô Thị Tố Nữ – 88252020078">
+  <meta name="theme-color" content="#5a3520">
+  <title>Lab 09 – JavaScript 2: DOM and Events | Ngô Thị Tố Nữ</title>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../">
+      <span class="brand-mark">TN</span>
+      <span>JavaScript Labs<small>Ngô Thị Tố Nữ · UEH</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false">&#9776;</button>
+    <nav aria-label="Điều hướng chính">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="../#bai-lab">Bài Lab</a></li>
+        <li><a href="../#kien-thuc">Kiến thức</a></li>
+        <li><a href="../#tu-danh-gia">Tự đánh giá</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hub-hero reveal">
+    <div class="breadcrumb"><a href="../">Trang chủ</a> &rsaquo; Lab 09</div>
+    <h1>Lab 09 – JavaScript 2: DOM and Events</h1>
+    <p>Truy xuất và thay đổi phần tử bằng DOM, di chuyển trong cây DOM, tạo/xóa node, xử lý sự kiện, gỡ lỗi và kiểm tra dữ liệu Form.</p>
+    <div class="hub-meta"><span>8 exercise</span><span>Thư mục: JavaScript-Labs/Lab09/</span></div>
+  </section>
+  <section class="ex-grid">
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.1</span>
+      <h2>Basic DOM Selection</h2>
+      <p>Dùng getElementById, innerHTML/innerText, getAttribute, getElementsByTagName, getElementsByClassName, querySelector(All), setAttribute và style để đọc/ghi nội dung trang.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise01/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.2</span>
+      <h2>DOM Family Relations</h2>
+      <p>Khám phá firstChild, nextSibling, parentNode trong Console; duyệt childNodes của #stories và tô màu các node phần tử (nodeType = 1).</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise02/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.3</span>
+      <h2>Modifying the DOM</h2>
+      <p>Tạo &lt;p&gt; mới bằng createElement/createTextNode/appendChild và xóa mục “chapters” bằng removeChild.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise03/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.4</span>
+      <h2>Simple Event Handling</h2>
+      <p>Gắn addEventListener cho nút Hide/Show (ẩn hiện đoạn văn với CSS transition + setTimeout) và cho ảnh (mouseover chuyển xám, mouseout trở lại).</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise04/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.5</span>
+      <h2>Responding to Load Events</h2>
+      <p>Quan sát lỗi khi truy cập DOM trước khi trang tải xong, sau đó sửa bằng window.addEventListener("load", ...).</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise05/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a><a class="btn btn-ghost" href="Exercise05/error-demo.html">Bản lỗi trước khi sửa</a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.6</span>
+      <h2>Debugging Events</h2>
+      <p>Gắn sự kiện mouseover cho các .movingDiv, đặt breakpoint trong tab Sources để xem biến e và e.target.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise06/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.7</span>
+      <h2>Working with Forms</h2>
+      <p>Đổi màu nền ô nhập khi focus và trả lại khi blur bằng một hàm xử lý dùng chung.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise07/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 9.8</span>
+      <h2>Form Validation</h2>
+      <p>Bắt sự kiện submit, kiểm tra các ô trống, chặn gửi form bằng preventDefault() và hiển thị danh sách lỗi trong khối #errors.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise08/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+  </section>
+  <nav class="lab-switch"><a class="btn btn-ghost" href="../Lab08/">&larr; Lab 08</a><a class="btn btn-ghost" href="../Lab10/">Lab 10 &rarr;</a></nav>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong>NGÔ THỊ TỐ NỮ</strong> · MSSV 88252020078 · Lớp HP 26C3INF50902701<br>
+      <small>Phát triển ứng dụng Thương mại điện tử – Đại học Kinh tế TP. Hồ Chí Minh (UEH)</small>
+    </div>
+    <div>
+      <a href="https://github.com/KellyToNu/NGO-THI-TO-NU" target="_blank" rel="noopener">GitHub Repository</a> ·
+      <a href="https://github.com/KellyToNu/NGO-THI-TO-NU/tree/main/JavaScript-Labs" target="_blank" rel="noopener">README</a><br>
+      <small>Cập nhật: <span id="lastUpdated">12/2026</span></small>
+    </div>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Lên đầu trang">&uarr;</button>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
