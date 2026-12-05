@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Exercise 8.1 – Enabling/Disabling JavaScript</title>
+   <link rel="stylesheet" href="../../css/fonts.css" />
+   <link rel="stylesheet" href="../../css/exercise-nav.css" />
+   <link rel="stylesheet" href="css/js-test.css" />
+</head>
+<body>
+<nav class="ex-topbar"><a href="../index.html">&larr; Lab 08</a><strong>Exercise 8.1 – Enabling/Disabling JavaScript</strong><a class="ex-home" href="../../index.html">Trang chủ JavaScript-Labs</a></nav>
+
+<main class="test-card">
+  <h1>JavaScript Test</h1>
+
+  <!-- Mặc định hiển thị trạng thái "tắt"; nếu JavaScript chạy được, đoạn script bên dưới sẽ đổi nội dung -->
+  <p id="jsStatus" class="status status-off">You have JavaScript disabled</p>
+
+  <noscript>
+    <p class="status status-off">&#9888; Trình duyệt đang TẮT JavaScript – thẻ &lt;noscript&gt; được hiển thị.</p>
+  </noscript>
+
+  <p class="meta">Thời điểm kiểm tra: <b id="checkedAt">(JavaScript đang tắt)</b></p>
+
+  <script>
+    // Lưu ý: không đặt tên biến là "status" vì trùng thuộc tính window.status của trình duyệt
+    var statusBox = document.getElementById("jsStatus");
+    statusBox.innerHTML = "You have JavaScript enabled";
+    statusBox.className = "status status-on";
+    document.getElementById("checkedAt").textContent = new Date().toLocaleString("vi-VN");
+  </script>
+
+  <h2>Cách bật / tắt JavaScript trên Google Chrome</h2>
+  <ol>
+    <li>Mở <b>Settings</b> &rarr; <b>Privacy and security</b> &rarr; <b>Site settings</b> &rarr; <b>JavaScript</b>.</li>
+    <li>Chọn <b>Don't allow sites to use JavaScript</b> để tắt, hoặc <b>Sites can use JavaScript</b> để bật lại.</li>
+    <li>Cách nhanh khi đang mở DevTools (F12): nhấn <b>Ctrl + Shift + P</b>, gõ <code>Disable JavaScript</code> rồi Enter; tải lại trang (F5).</li>
+  </ol>
+  <p>Trên Firefox: gõ <code>about:config</code>, tìm <code>javascript.enabled</code> và đổi giá trị true/false.</p>
+  <p>Trang kiểm tra gốc trong tài liệu: <a href="http://examples.funwebdev.com/JavaScriptTest.php" target="_blank" rel="noopener">examples.funwebdev.com/JavaScriptTest.php</a>.
+     Trang này tái hiện lại cùng phép thử để chạy được trực tiếp trên GitHub Pages.</p>
+</main>
+</body>
+</html>

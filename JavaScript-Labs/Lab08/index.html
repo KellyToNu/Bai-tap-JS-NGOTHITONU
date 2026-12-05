@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Danh sách exercise Lab 08">
+  <meta name="author" content="Ngô Thị Tố Nữ – 88252020078">
+  <meta name="theme-color" content="#5a3520">
+  <title>Lab 08 – JavaScript 1: Language Foundations | Ngô Thị Tố Nữ</title>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../">
+      <span class="brand-mark">TN</span>
+      <span>JavaScript Labs<small>Ngô Thị Tố Nữ · UEH</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false">&#9776;</button>
+    <nav aria-label="Điều hướng chính">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="../#bai-lab">Bài Lab</a></li>
+        <li><a href="../#kien-thuc">Kiến thức</a></li>
+        <li><a href="../#tu-danh-gia">Tự đánh giá</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hub-hero reveal">
+    <div class="breadcrumb"><a href="../">Trang chủ</a> &rsaquo; Lab 08</div>
+    <h1>Lab 08 – JavaScript 1: Language Foundations</h1>
+    <p>Nhúng JavaScript vào HTML, cú pháp cơ bản, Console, các đối tượng có sẵn (String, Date, Math), mảng, hàm và đối tượng.</p>
+    <div class="hub-meta"><span>12 exercise</span><span>Thư mục: JavaScript-Labs/Lab08/</span></div>
+  </section>
+  <section class="ex-grid">
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.1</span>
+      <h2>Enabling/Disabling JavaScript</h2>
+      <p>Tạo trang kiểm tra trạng thái JavaScript: khi bật, script đổi dòng chữ thành “You have JavaScript enabled”; khi tắt, trang giữ thông báo “disabled” và hiện nội dung &lt;noscript&gt;.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise01/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.2</span>
+      <h2>Embedded JavaScript</h2>
+      <p>Nhúng thẻ &lt;script&gt; trực tiếp trong &lt;head&gt; và gọi alert("Hello World!") – hộp thoại xuất hiện trước khi trang hiển thị.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise02/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.3</span>
+      <h2>External JavaScript</h2>
+      <p>Tách mã ra file hello.js, dùng document.write() và biến count (tăng từ 1 lên 2) để ghi nội dung lên đầu trang.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise03/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.4</span>
+      <h2>Using noscript</h2>
+      <p>Bổ sung thẻ &lt;noscript&gt; để hiển thị thông báo thay thế cho người dùng tắt JavaScript.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise04/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.5</span>
+      <h2>Using the Browser Console</h2>
+      <p>Chuyển hello.js vào thư mục js/, cố ý viết sai “doccumment” để đọc lỗi trong Console, sau đó sửa lỗi; dùng Console để xem biến count, output, temp và thử console.log/warn/error.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise05/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a><a class="btn btn-ghost" href="Exercise05/error-demo.html">Bản cố ý gây lỗi</a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.6</span>
+      <h2>Using Built-in JavaScript Objects</h2>
+      <p>So sánh String object với string literal (typeof, == và ===), tạo đối tượng Date và dùng Math.PI, Math.sqrt(), Math.random().</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise06/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.7</span>
+      <h2>Arrays</h2>
+      <p>Tạo mảng ngày trong tuần, dùng push()/unshift(), duyệt mảng bằng for để tạo bảng lịch 30 ngày bắt đầu từ Chủ nhật; ngày dài hơn 3 ký tự được in nghiêng.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise07/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.8</span>
+      <h2>JavaScript Functions</h2>
+      <p>Viết hàm outputBox(num) trả về chuỗi HTML, gọi trong vòng lặp để tạo 5 hộp; quan sát phạm vi biến (var cục bộ và biến toàn cục) qua Console.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise08/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.9</span>
+      <h2>Functions as Objects</h2>
+      <p>Tính tổng tiền giỏ hàng có thuế: lần lượt dùng hàm lồng, hàm gán vào biến, hàm ẩn danh và truyền hàm như tham số (callback) – kết quả $31.50.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise09/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.10</span>
+      <h2>Creating JavaScript Objects</h2>
+      <p>Tạo đối tượng đơn hàng bằng new Object(), {}, ký pháp ngoặc vuông, object literal và constructor function có phương thức output().</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise10/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.11</span>
+      <h2>Arrays of Objects</h2>
+      <p>Duyệt mảng các đối tượng Country, truy cập thuộc tính bằng dấu chấm/ngoặc vuông và vòng lặp for..in, hiển thị kèm cờ quốc gia.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise11/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+    <article class="ex-card reveal">
+      <span class="ex-num">Exercise 8.12</span>
+      <h2>Test Your Knowledge (exercise.html)</h2>
+      <p>Bài tự luyện: thay các đoạn HTML lặp lại (châu lục, quốc gia, bài viết, phân trang) bằng các hàm JavaScript đọc dữ liệu từ travel-data.js.</p>
+      <div class="ex-links">
+        <a class="btn btn-primary" href="Exercise12/">Mở bài <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg></a>
+      </div>
+    </article>
+  </section>
+  <nav class="lab-switch"><a class="btn btn-ghost" href="../">&larr; Trang chủ</a><a class="btn btn-ghost" href="../Lab09/">Lab 09 &rarr;</a></nav>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong>NGÔ THỊ TỐ NỮ</strong> · MSSV 88252020078 · Lớp HP 26C3INF50902701<br>
+      <small>Phát triển ứng dụng Thương mại điện tử – Đại học Kinh tế TP. Hồ Chí Minh (UEH)</small>
+    </div>
+    <div>
+      <a href="https://github.com/KellyToNu/NGO-THI-TO-NU" target="_blank" rel="noopener">GitHub Repository</a> ·
+      <a href="https://github.com/KellyToNu/NGO-THI-TO-NU/tree/main/JavaScript-Labs" target="_blank" rel="noopener">README</a><br>
+      <small>Cập nhật: <span id="lastUpdated">12/2026</span></small>
+    </div>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Lên đầu trang">&uarr;</button>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

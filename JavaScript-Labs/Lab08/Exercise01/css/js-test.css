@@ -1,0 +1,11 @@
+body { margin: 0; background: #f7efe2; font-family: "Be Vietnam Pro", Arial, sans-serif; color: #3b2416; }
+.test-card { max-width: 760px; margin: 24px auto; background: #fff; padding: 24px 32px; border-radius: 10px;
+             box-shadow: 0 4px 14px rgba(90,53,32,.12); line-height: 1.6; }
+.test-card h1 { margin-top: 0; color: #8a4b2a; }
+.test-card h2 { font-size: 1.15em; color: #5a3520; margin-top: 1.6em; }
+.status { font-size: 1.5em; font-weight: 700; padding: 14px 18px; border-radius: 8px; }
+.status-on  { background: #fde9c8; color: #8a4b2a; border: 2px solid #d4a017; }
+.status-off { background: #fde3dc; color: #b3261e; border: 2px solid #b3261e; }
+.meta { color: #7a5a44; }
+code { background: #f3e3c3; padding: 1px 5px; border-radius: 3px; }
+a { color: #b5542f; }
